@@ -1,7 +1,7 @@
 
 ### Olá!
 
-eu sou o Eric formiga 🖐️, Sou um desenvolvedor front-end apaixonado por tecnologia, Atualmente crio projetos com:
+eu sou o Eric formiga 🖐️, Sou um desenvolvedor apaixonado por tecnologia, Atualmente crio projetos com:
 - HTML
 - CSS
 - Javscript
